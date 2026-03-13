@@ -1,0 +1,58 @@
+#mega-menu{
+    display: flex;
+    justify-content: space-between;
+    background-color:#111 ;
+    color: white;
+    padding: 20px;
+}
+h3{
+    list-style: none;
+}
+
+.links {
+  display: flex;
+  gap: 25px;
+}
+
+.links a {
+  color: #626060;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.links li {
+  list-style: none;
+}
+
+.links a {
+  text-decoration: none;
+}
+
+.menu {
+  position: absolute;
+  top: 60px;
+  left: 0;
+  width: 100%;
+  opacity: 0;
+  pointer-events: none;
+  padding-top: 30px;
+}
+
+.menu ul {
+  list-style: none;
+}
+
+.pages {
+  position: relative;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.mega-menu {
+  background: #111;
+  display: flex;
+  justify-content: space-between;
+  padding: 50px 80px;
+  gap: 90px;
+  transition: 0.3s;
+}
